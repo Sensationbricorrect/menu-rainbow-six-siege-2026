@@ -1,0 +1,15 @@
+{
+  "build": "nuxy-bb063f",
+  "stack": [
+    "python",
+    "rust",
+    "lua"
+  ],
+  "flags": {
+    "core": false,
+    "utils": false,
+    "misc": true
+  },
+  "revision": 626,
+  "rev": "7ru8-b267"
+}
