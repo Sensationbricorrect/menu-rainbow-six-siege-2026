@@ -1,0 +1,6 @@
+# nuxy-bb063f
+*.pyc
+*.egg-info/
+.venv/
+target/
+# 6ejd-7702
